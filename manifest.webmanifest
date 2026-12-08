@@ -1,0 +1,19 @@
+{
+  "name": "今夜のごはんガチャ",
+  "short_name": "ごはんガチャ",
+  "description": "ガチャを回して、今夜の夕食を楽しく決める無料ゲーム。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f4ed",
+  "theme_color": "#f2c84b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ごはんガチャ">
+  <rect width="512" height="512" rx="112" fill="#f2c84b"/>
+  <circle cx="256" cy="210" r="150" fill="#fffdf8" stroke="#26221f" stroke-width="18"/>
+  <path d="M106 210h300a150 150 0 0 1-300 0Z" fill="#d94c3d"/>
+  <circle cx="256" cy="210" r="31" fill="#fffdf8" stroke="#26221f" stroke-width="14"/>
+  <path d="M190 356h132l27 79H163Z" fill="#2b8278" stroke="#26221f" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M216 151c0-25 18-34 18-56M264 151c0-25 18-34 18-56M312 151c0-25 18-34 18-56" fill="none" stroke="#d94c3d" stroke-width="16" stroke-linecap="round"/>
+</svg>
